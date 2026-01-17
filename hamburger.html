@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar Hero Section</title>
+    <link rel="stylesheet" href="hamburger.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar_container">
+        <div class="logo">Brand</div>
+        <button class="hamburger">
+          <span class="menu-open">☰</span>
+          <span class="menu-close">x</span>
+        </button>
+        <nav class="nav-links">
+          <a href="#" class="nav_item">Home</a>
+          <a href="#" class="nav_item">Features</a>
+          <a href="#" class="nav_item">Pricing</a>
+          <a href="#" class="nav_item btn">Login</a>
+        </nav>
+      </div>
+    </header>
+    <main class="hero">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1 class="text">Build better products with confidence</h1>
+          <p class="desc">
+            A modern platform that helps teams plan, track, and deliver faster.
+          </p>
+
+          <div class="hero_buttons">
+            <button class="hero-btn primary">Get Started</button>
+            <button class="hero-btn secondary">Learn More</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="image.png"
+            alt="hero illustration"
+            class="img-placeholder"
+          />
+        </div>
+      </div>
+    </main>
+    <script>
+      const navbar = document.body.querySelector(".navbar_container");
+      const hamburger = document.body.querySelector(".hamburger");
+      hamburger.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

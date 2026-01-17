@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 500px;
+    background-color: rgb(222, 241, 241);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+.card-title img {
+    width: 100%;
+    max-width: 40px;
+    height: auto;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.card-text {
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: grey;
+}
+
+.action-btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.secondary {
+    background-color: orange;
+    color: white;
+}
+
+.btn:focus-visible{
+    outline: 2px solid rgb(147, 195, 201);
+}
